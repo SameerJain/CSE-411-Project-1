@@ -1,4 +1,4 @@
-# Generated output from running the scripts locally
+# Generated output from running the scripts locally, if you want make changes feel free
 *.tar.gz
 *_report*.txt
 *.log
