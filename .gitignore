@@ -8,7 +8,7 @@ reports/
 # Submission archive (build it fresh, don't commit it)
 *.zip
 
-# Editor / OS junk
+# Editor / OS junk, please add if u have anything 
 .vscode/
 .idea/
 *.swp
