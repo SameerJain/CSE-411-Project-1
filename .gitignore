@@ -1,0 +1,16 @@
+# Generated output from running the scripts locally
+*.tar.gz
+*_report*.txt
+*.log
+backups/
+reports/
+
+# Submission archive (build it fresh, don't commit it)
+*.zip
+
+# Editor / OS junk
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
