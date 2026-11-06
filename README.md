@@ -7,10 +7,12 @@ Zoe Vander Valk
 Tabshir Khandaker
 
 # Script 1: system_audit.sh - Sameer Jain
-Description:
-How to run:
-Cron setup (crontab -e entry):
-Sample output:
+
+chmod +x system_audit.sh
+./system_audit.sh
+
+cron: crontab -e entry:
+0 0 * * * /home/samee/CSE-411-Project-1/system_audit.sh
 
 # Script 2: backup.sh
 Description: Backs Up a Directory and Deletes Backups Older Than 3 Days
