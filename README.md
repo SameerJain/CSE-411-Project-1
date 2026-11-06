@@ -13,9 +13,17 @@ Cron setup (crontab -e entry):
 Sample output:
 
 # Script 2: backup.sh
-Description:
-How to run:
+Description: Backs Up a Directory and Deletes Backups Older Than 3 Days
+How to run: 
+mkdir -p "$HOME/backups"
+chmod +x backup.sh
+./backup.sh
+
+
 Sample output:
+
+<img width="601" height="119" alt="image" src="https://github.com/user-attachments/assets/04d1346c-0271-4a67-a7e3-af8df9586ff2" />
+
 
 # Script 3: monitor.sh 
 Description:
