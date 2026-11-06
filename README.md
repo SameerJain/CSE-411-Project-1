@@ -14,6 +14,7 @@ Sample output:
 
 # Script 2: backup.sh
 Description: Backs Up a Directory and Deletes Backups Older Than 3 Days
+
 How to run: 
 mkdir -p "$HOME/backups"
 chmod +x backup.sh
