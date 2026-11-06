@@ -29,6 +29,9 @@ Sample output:
 
 
 # Script 3: monitor.sh 
-Description:
+Description: Monitors log files, checks disk usage and cpu usage and gives warnings when they are too high
 How to run:
+chmod +x monitor.sh
+./monitor.sh
 Sample output:
+
