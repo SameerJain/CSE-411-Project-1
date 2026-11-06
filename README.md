@@ -33,5 +33,12 @@ Description: Monitors log files, checks disk usage and cpu usage and gives warni
 How to run:
 chmod +x monitor.sh
 ./monitor.sh
+
+Sample output:
+
+<img width="1247" height="425" alt="Screenshot From 2026-11-05 23-50-45" src="https://github.com/user-attachments/assets/c21cc04c-e3b2-46a9-a14b-88e5a21393a4" />
+
+<img width="419" height="153" alt="Screenshot From 2026-11-05 23-52-06" src="https://github.com/user-attachments/assets/3e468ea6-1543-4353-a85a-6e395917ef37" />
+
 Sample output:
 
